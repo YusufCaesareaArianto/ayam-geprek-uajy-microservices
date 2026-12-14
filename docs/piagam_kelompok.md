@@ -4,9 +4,9 @@
 **Studi Kasus:** Platform Pemesanan Ayam Geprek Kantin Kampus 3 UAJY  
 
 ## 1. Anggota & Pembagian Tanggung Jawab
-1. **Anggota A (*[Nama]* — *[NIM]*):** Memimpin Tahap 1. Arsitektur, ADR, kontrak OpenAPI, alur Saga, skema event, dan API Gateway (BFF).
-2. **Anggota B (*[Nama]* — *[NIM]*):** Memimpin Tahap 2. Layanan Katalog, Pesanan, Pembayaran, Notifikasi, dan pengujian otomatis.
-3. **Anggota C (*[Nama]* — *[NIM]*):** Memimpin Tahap 3. Layanan Rekomendasi AI, Docker Compose, CI, log/metrik, dan uji ketahanan.
+1. **Anggota A (*[Yusuf Caesarea Arianto/230712331]*):** Memimpin Tahap 1. Arsitektur, ADR, kontrak OpenAPI, alur Saga, skema event, dan API Gateway (BFF).
+2. **Anggota B (*[Michael Ardiyanto/230712327]*):** Memimpin Tahap 2. Layanan Katalog, Pesanan, Pembayaran, Notifikasi, dan pengujian otomatis.
+3. **Anggota C (*[Claire Carla Soumikil/210711148]*):** Memimpin Tahap 3. Layanan Rekomendasi AI, Docker Compose, CI, log/metrik, dan uji ketahanan.
 
 ## 2. Aturan Alur Kerja Git
 - Dilarang *push* langsung ke `main`.
