@@ -1,0 +1,31 @@
+openapi: 3.0.3
+info:
+  title: Sistem Pemesanan Ayam Geprek Kantin Kampus 3 UAJY - Kontrak API v1
+  version: 1.0.0
+servers:
+  - url: http://localhost:8000/api/v1
+paths:
+  /health:
+    get:
+      summary: Health check layanan
+      responses:
+        '200':
+          description: Layanan sehat
+  /beranda:
+    get:
+      summary: Endpoint komposit BFF (Katalog + Rekomendasi AI + Status Pesanan)
+      responses:
+        '200':
+          description: Data gabungan berhasil diambil
+  /menu:
+    get:
+      summary: Daftar menu dan stok Ayam Geprek
+      responses:
+        '200':
+          description: Berhasil mengambil daftar menu
+  /pesanan:
+    post:
+      summary: Buat pesanan baru (Koordinator Saga)
+      responses:
+        '201':
+          description: Pesanan berhasil dibuat
